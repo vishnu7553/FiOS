@@ -1,0 +1,9 @@
+[submodule "ORCHESTRATOR"]
+	path = ORCHESTRATOR
+	url = https://github.com/vishnu7553/Friday-Orchestrator.git
+[submodule "UI"]
+	path = UI
+	url = https://github.com/vishnu7553/Friday-UI.git
+[submodule "FRIDAY-Engine"]
+	path = FRIDAY-Engine
+	url = https://github.com/vishnu7553/Friday-Engine.git
